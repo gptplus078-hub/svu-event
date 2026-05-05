@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بطولة الشطرنج الافتراضية - دليل فعاليات الجامعة الافتراضية</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="../assets/css/styles.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- شريط التنقل -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html"><i class="bi bi-stars"></i> <span data-translate="brand">دليل فعاليات الجامعة</span></a>
+            <div class="d-flex align-items-center order-lg-last">
+                <div class="control-buttons">
+                    <button class="btn-control" id="themeBtn" onclick="toggleTheme()"><i class="bi bi-moon-fill"></i></button>
+                    <button class="btn-control" id="langBtn" onclick="toggleLanguage()">EN</button>
+                </div>
+                <button class="navbar-toggler ms-2" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><span class="navbar-toggler-icon"></span></button>
+            </div>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item"><a class="nav-link" href="../index.html" data-translate="navHome">الرئيسية</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../events.html" data-translate="navEvents">الفعاليات</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../about.html" data-translate="navAbout">عن الدليل</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../contact.html" data-translate="navContact">اتصل بنا</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- رأس الفعالية -->
+    <section class="hero-section" style="padding: 60px 0;">
+        <div class="container">
+            <span class="badge-sports badge-pill mb-3" style="font-size:1rem; padding:8px 20px;" data-translate-ar="رياضة" data-translate-en="Sports">رياضة</span>
+            <h1 data-translate-ar="بطولة الشطرنج الافتراضية" data-translate-en="Virtual Chess Tournament">بطولة الشطرنج الافتراضية</h1>
+            <p><i class="bi bi-calendar3"></i> <span data-translate-ar="20 مايو 2026" data-translate-en="May 20, 2026">20 مايو 2026</span> | <i class="bi bi-geo-alt"></i> <span data-translate-ar="Chess.com" data-translate-en="Chess.com">Chess.com</span></p>
+        </div>
+    </section>
+
+    <!-- المحتوى -->
+    <main class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-8">
+                    <img src="../assets/img/event6.jpg" class="event-detail-img mb-4" alt="بطولة الشطرنج الافتراضية">
+
+                    <div class="event-info-box fade-up">
+                        <h3><i class="bi bi-info-circle text-primary"></i> <span data-translate="eventAbout">عن الفعالية</span></h3>
+                        <p data-translate-ar="بطولة شطرنج أونلاين مفتوحة لجميع طلاب الجامعة الافتراضية السورية. تُقام البطولة على منصة Chess.com بنظام خروج المغلوب، مع جوائز قيمة للمراكز الثلاثة الأولى." data-translate-en="An online chess tournament open to all students of the Syrian Virtual University. The tournament is held on Chess.com with a knockout system, with valuable prizes for the top three positions.">بطولة شطرنج أونلاين مفتوحة لجميع طلاب الجامعة الافتراضية السورية. تُقام البطولة على منصة Chess.com بنظام خروج المغلوب، مع جوائز قيمة للمراكز الثلاثة الأولى.</p>
+                        <h5 class="mt-4" data-translate-ar="الأهداف:" data-translate-en="Objectives:">الأهداف:</h5>
+                        <ul id="objectives-list"><li data-translate-ar="تعزيز التفكير الاستراتيجي لدى الطلاب" data-translate-en="Enhance strategic thinking among students">تعزيز التفكير الاستراتيجي لدى الطلاب</li><li data-translate-ar="خلق بيئة تنافسية صحية" data-translate-en="Create a healthy competitive environment">خلق بيئة تنافسية صحية</li><li data-translate-ar="اكتشاف المواهب في لعبة الشطرنج" data-translate-en="Discover chess talents">اكتشاف المواهب في لعبة الشطرنج</li><li data-translate-ar="تشجيع الأنشطة الذهنية" data-translate-en="Encourage mental activities">تشجيع الأنشطة الذهنية</li></ul>
+                    </div>
+
+                    <div class="event-info-box fade-up">
+                        <h3><i class="bi bi-images text-primary"></i> <span data-translate="eventGallery">معرض الصور</span></h3>
+                        <div class="row g-3 mt-2">
+                            <div class="col-4"><img src="../assets/img/event6.jpg" class="img-fluid rounded-3" alt="صورة" style="cursor:pointer; height:130px; width:100%; object-fit:cover;"></div><div class="col-4"><img src="../assets/img/event2.jpg" class="img-fluid rounded-3" alt="صورة" style="cursor:pointer; height:130px; width:100%; object-fit:cover;"></div><div class="col-4"><img src="../assets/img/event4.png" class="img-fluid rounded-3" alt="صورة" style="cursor:pointer; height:130px; width:100%; object-fit:cover;"></div>
+                        </div>
+                    </div>
+
+                    <div class="event-info-box fade-up">
+                        <h3><i class="bi bi-link-45deg text-primary"></i> <span data-translate="eventRelated">فعاليات ذات صلة</span></h3>
+                        <div class="row g-3 mt-2">
+                            <div class="col-md-6"><div class="card"><div class="card-img-wrapper"><img src="../assets/img/event7.jpg" class="card-img-top" alt="أمسية موسيقية شرقية" style="height:150px;"></div><div class="card-body"><h6 class="card-title" data-translate-ar="أمسية موسيقية شرقية" data-translate-en="Oriental Music Evening">أمسية موسيقية شرقية</h6><a href="event3.html" class="btn btn-sm btn-primary-custom" data-translate="detailsBtn">التفاصيل</a></div></div></div><div class="col-md-6"><div class="card"><div class="card-img-wrapper"><img src="../assets/img/event5.jpg" class="card-img-top" alt="ورشة البرمجة التفاعلية" style="height:150px;"></div><div class="card-body"><h6 class="card-title" data-translate-ar="ورشة البرمجة التفاعلية" data-translate-en="Interactive Programming Workshop">ورشة البرمجة التفاعلية</h6><a href="event6.html" class="btn btn-sm btn-primary-custom" data-translate="detailsBtn">التفاصيل</a></div></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="event-info-box">
+                        <h4><i class="bi bi-clipboard-data text-primary"></i> <span data-translate="eventInfo">معلومات الفعالية</span></h4>
+                        <ul class="list-unstyled mt-3">
+                            <li class="mb-3 d-flex align-items-center"><i class="bi bi-calendar3 text-primary fs-5 ms-3"></i><div><strong data-translate-ar="التاريخ" data-translate-en="Date">التاريخ</strong><br><span class="text-muted" data-translate-ar="20 مايو 2026" data-translate-en="May 20, 2026">20 مايو 2026</span></div></li>
+                            <li class="mb-3 d-flex align-items-center"><i class="bi bi-clock text-primary fs-5 ms-3"></i><div><strong data-translate-ar="الوقت" data-translate-en="Time">الوقت</strong><br><span class="text-muted" data-translate-ar="4:00 - 8:00 مساءً" data-translate-en="4:00 - 8:00 PM">4:00 - 8:00 مساءً</span></div></li>
+                            <li class="mb-3 d-flex align-items-center"><i class="bi bi-geo-alt text-primary fs-5 ms-3"></i><div><strong data-translate="eventLocation">الموقع</strong><br><span class="text-muted" data-translate-ar="Chess.com" data-translate-en="Chess.com">Chess.com</span></div></li>
+                            <li class="mb-3 d-flex align-items-center"><i class="bi bi-people text-primary fs-5 ms-3"></i><div><strong data-translate-ar="المقاعد" data-translate-en="Seats">المقاعد</strong><br><span class="text-muted" data-translate-ar="64 لاعب" data-translate-en="64 players">64 لاعب</span></div></li>
+                            <li class="mb-3 d-flex align-items-center"><i class="bi bi-tag text-primary fs-5 ms-3"></i><div><strong data-translate-ar="التصنيف" data-translate-en="Category">التصنيف</strong><br><span class="badge-sports badge-pill" data-translate-ar="رياضة" data-translate-en="Sports">رياضة</span></div></li>
+                            <li class="mb-3 d-flex align-items-center"><i class="bi bi-cash text-primary fs-5 ms-3"></i><div><strong data-translate-ar="الرسوم" data-translate-en="Fee">الرسوم</strong><br><span class="text-muted" data-translate-ar="مجاني" data-translate-en="Free">مجاني</span></div></li>
+                        </ul>
+                    </div>
+                    <div class="event-info-box text-center">
+                        <button class="btn btn-primary-custom w-100 mb-3" data-bs-toggle="modal" data-bs-target="#bookingModal"><i class="bi bi-ticket-perforated"></i> <span data-translate="bookingTitle">حجز مكان</span></button>
+                        <button class="btn btn-outline-custom w-100 mb-3"><i class="bi bi-calendar-plus"></i> <span data-translate="eventAddCalendar">أضف للتقويم</span></button>
+                        <button class="btn btn-outline-custom w-100"><i class="bi bi-share"></i> <span data-translate="eventShare">شارك الفعالية</span></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal حجز -->
+    <div class="modal fade" id="bookingModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content" style="background:var(--bg-card); border-radius:var(--radius);">
+                <div class="modal-header border-0"><h5 class="modal-title" data-translate="bookingTitle">حجز مكان في الفعالية</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+                <div class="modal-body">
+                    <form><div class="mb-3"><label class="form-label" data-translate="contactName">الاسم الكامل</label><input type="text" class="form-control" placeholder="أدخل اسمك" style="background:var(--bg-body); color:var(--text-primary); border:2px solid var(--border-color); border-radius:var(--radius-sm);"></div><div class="mb-3"><label class="form-label" data-translate="contactEmail">البريد الإلكتروني</label><input type="email" class="form-control" placeholder="example@email.com" style="background:var(--bg-body); color:var(--text-primary); border:2px solid var(--border-color); border-radius:var(--radius-sm);"></div><div class="mb-3"><label class="form-label" data-translate-ar="رقم الهاتف" data-translate-en="Phone Number">رقم الهاتف</label><input type="tel" class="form-control" placeholder="+963" style="background:var(--bg-body); color:var(--text-primary); border:2px solid var(--border-color); border-radius:var(--radius-sm);"></div></form>
+                </div>
+                <div class="modal-footer border-0"><button type="button" class="btn btn-outline-custom" data-bs-dismiss="modal" data-translate="bookingCancel">إلغاء</button><button type="button" class="btn btn-primary-custom" data-translate="bookingConfirm">تأكيد الحجز</button></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- التذييل -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-3"><h5><i class="bi bi-stars"></i> <span data-translate="brand">دليل فعاليات الجامعة</span></h5><p data-translate="footerDesc">منصة شاملة لعرض جميع فعاليات الجامعة الافتراضية السورية.</p></div>
+                <div class="col-md-4 mb-3"><h5 data-translate="footerLinks">روابط سريعة</h5><ul class="list-unstyled"><li><a href="../index.html" data-translate="navHome">الرئيسية</a></li><li><a href="../events.html" data-translate="navEvents">الفعاليات</a></li><li><a href="../about.html" data-translate="navAbout">عن الدليل</a></li><li><a href="../contact.html" data-translate="navContact">اتصل بنا</a></li></ul></div>
+                <div class="col-md-4 mb-3"><h5 data-translate="footerContact">تواصل معنا</h5><p><i class="bi bi-envelope"></i> info@svuonline.org</p><p><i class="bi bi-telephone"></i> +963-11-1234567</p><div class="mt-2"><a href="#" class="me-2"><i class="bi bi-facebook fs-5"></i></a><a href="#" class="me-2"><i class="bi bi-twitter-x fs-5"></i></a><a href="#" class="me-2"><i class="bi bi-instagram fs-5"></i></a><a href="#"><i class="bi bi-youtube fs-5"></i></a></div></div>
+            </div>
+            <div class="footer-bottom"><p data-translate="footerRights">© 2026 دليل فعاليات الجامعة الافتراضية السورية. جميع الحقوق محفوظة.</p></div>
+        </div>
+    </footer>
+
+    <button id="scrollTopBtn" title="العودة للأعلى"><i class="bi bi-arrow-up"></i></button>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

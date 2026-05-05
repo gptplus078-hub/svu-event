@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عن الدليل - دليل فعاليات الجامعة الافتراضية</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="assets/css/styles.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- شريط التنقل -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><i class="bi bi-stars"></i> <span data-translate="brand">دليل فعاليات الجامعة</span></a>
+            <div class="d-flex align-items-center order-lg-last">
+                <div class="control-buttons">
+                    <button class="btn-control" id="themeBtn" onclick="toggleTheme()"><i class="bi bi-moon-fill"></i></button>
+                    <button class="btn-control" id="langBtn" onclick="toggleLanguage()">EN</button>
+                </div>
+                <button class="navbar-toggler ms-2" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><span class="navbar-toggler-icon"></span></button>
+            </div>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html" data-translate="navHome">الرئيسية</a></li>
+                    <li class="nav-item"><a class="nav-link" href="events.html" data-translate="navEvents">الفعاليات</a></li>
+                    
+                    <li class="nav-item"><a class="nav-link" href="about.html" data-translate="navAbout">عن الدليل</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html" data-translate="navContact">اتصل بنا</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- رأس الصفحة -->
+    <section class="hero-section" style="padding: 60px 0;">
+        <div class="container">
+            <h1 data-translate="navAbout">عن دليل الفعاليات</h1>
+            <p>تعرّف على رؤيتنا ورسالتنا وفريق العمل</p>
+        </div>
+    </section>
+
+    <!-- المحتوى -->
+    <main class="py-5">
+        <div class="container">
+            <!-- الهدف والرؤية -->
+            <div class="row g-4 mb-5">
+                <div class="col-lg-6 fade-up">
+                    <div class="event-info-box h-100">
+                        <h3 data-translate="aboutGoalTitle"><i class="bi bi-bullseye text-primary"></i> هدف الدليل</h3>
+                        <p>يهدف دليل فعاليات الجامعة الافتراضية السورية إلى توفير منصة شاملة ومتكاملة تجمع جميع الفعاليات والأنشطة التي تنظمها الجامعة وكلياتها المختلفة. نسعى لتسهيل وصول الطلاب وأعضاء هيئة التدريس والمجتمع إلى المعلومات المتعلقة بالفعاليات الثقافية والرياضية والموسيقية والعائلية.</p>
+                        <p>من خلال هذا الدليل، نوفر تجربة بحث وتصفح سلسة تمكّن المستخدمين من اكتشاف الفعاليات القادمة، والتسجيل فيها، ومشاركتها مع الآخرين.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6 fade-up">
+                    <div class="event-info-box h-100">
+                        <h3 data-translate="aboutVisionTitle"><i class="bi bi-eye text-primary"></i> رؤيتنا ورسالتنا</h3>
+                        <p><strong>الرؤية:</strong> أن نكون المنصة الأولى والمرجع الأساسي لجميع الفعاليات الجامعية في الفضاء الافتراضي العربي.</p>
+                        <p><strong>الرسالة:</strong> تعزيز التواصل بين أفراد المجتمع الجامعي من خلال توفير معلومات دقيقة ومحدثة عن الفعاليات، وتشجيع المشاركة الفعالة في الحياة الجامعية الافتراضية.</p>
+                        <p><strong>القيم:</strong> الشفافية، التميز، الابتكار، والشمولية في تقديم المحتوى.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- فريق العمل -->
+            <div class="mb-5">
+                <div class="section-header">
+                    <h2 data-translate="teamTitle">فريق العمل</h2>
+                    <p data-translate="teamSubtitle">الشركاء المساهمون في بناء هذا المشروع</p>
+                    <div class="divider"></div>
+                </div>
+                <div class="row g-4 justify-content-center">
+                    <div class="col-lg-4 col-md-6 fade-up">
+                        <div class="team-card">
+                            <img src="https://ui-avatars.com/api/?name=Gafar+Husian&background=6c63ff&color=fff&size=100&rounded=true" alt="جعفر مصطفى الحسيان">
+                            <h6>جعفر مصطفى الحسيان</h6>
+                            <p class="team-id">gafar_299359</p>
+                            <p class="team-group">C1</p>
+                            <span class="badge-pill badge-culture">مطور واجهات</span>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 fade-up">
+                        <div class="team-card">
+                            <img src="https://ui-avatars.com/api/?name=Sedra+Atallah&background=ff6584&color=fff&size=100&rounded=true" alt="سيدرة عبد الكريم العطالله">
+                            <h6>سيدرة عبد الكريم العطالله</h6>
+                            <p class="team-id">Sedra_328118</p>
+                            <p class="team-group">C3</p>
+                            <span class="badge-pill badge-music">مصممة UI/UX</span>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 fade-up">
+                        <div class="team-card">
+                            <img src="https://ui-avatars.com/api/?name=Layal+Dakkak&background=43b97f&color=fff&size=100&rounded=true" alt="ليال سامر الدكاك">
+                            <h6>ليال سامر الدكاك</h6>
+                            <p class="team-id">layal_332815</p>
+                            <p class="team-group">C7</p>
+                            <span class="badge-pill badge-sports">كاتبة محتوى</span>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 fade-up">
+                        <div class="team-card">
+                            <img src="https://ui-avatars.com/api/?name=Raghad+Shamat&background=ffb347&color=fff&size=100&rounded=true" alt="رغد حسان ابو الشامات">
+                            <h6>رغد حسان ابو الشامات</h6>
+                            <p class="team-id">raghad_327282</p>
+                            <p class="team-group">C7</p>
+                            <span class="badge-pill badge-family">مسؤولة الاختبار</span>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 fade-up">
+                        <div class="team-card">
+                            <img src="https://ui-avatars.com/api/?name=Mhd+Haj&background=9c27b0&color=fff&size=100&rounded=true" alt="محمد حاج حمود">
+                            <h6>محمد حاج حمود</h6>
+                            <p class="team-id">mhd_305002</p>
+                            <p class="team-group">C7</p>
+                            <span class="badge-pill badge-culture">مطور JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- سياسات تقديم فعالية -->
+            <div class="event-info-box fade-up">
+                <h3 data-translate="aboutPolicyTitle"><i class="bi bi-clipboard-check text-primary"></i> سياسات تقديم فعالية</h3>
+                <div class="row g-4 mt-2">
+                    <div class="col-md-6">
+                        <h5>شروط النشر</h5>
+                        <ul>
+                            <li>يجب أن تكون الفعالية مرتبطة بالجامعة أو مجتمعها</li>
+                            <li>توفير وصف واضح ومختصر للفعالية</li>
+                            <li>تحديد التاريخ والوقت والمكان بدقة</li>
+                            <li>إرفاق صورة مناسبة تمثل الفعالية</li>
+                            <li>تحديد التصنيف المناسب (ثقافة، رياضة، موسيقى، عائلي)</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-6">
+                        <h5>معايير القبول</h5>
+                        <ul>
+                            <li>المحتوى يجب أن يكون مناسباً لجميع الفئات</li>
+                            <li>عدم الترويج لمنتجات تجارية</li>
+                            <li>الالتزام بقوانين الجامعة وأنظمتها</li>
+                            <li>تقديم الطلب قبل 7 أيام من موعد الفعالية</li>
+                            <li>يحق للإدارة رفض أي فعالية لا تستوفي الشروط</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- التذييل -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-3"><h5><i class="bi bi-stars"></i> <span data-translate="brand">دليل فعاليات الجامعة</span></h5><p data-translate="footerDesc">منصة شاملة لعرض جميع فعاليات الجامعة الافتراضية السورية.</p></div>
+                <div class="col-md-4 mb-3"><h5 data-translate="footerLinks">روابط سريعة</h5><ul class="list-unstyled"><li><a href="index.html" data-translate="navHome">الرئيسية</a></li><li><a href="events.html" data-translate="navEvents">الفعاليات</a></li><li><a href="about.html" data-translate="navAbout">عن الدليل</a></li><li><a href="contact.html" data-translate="navContact">اتصل بنا</a></li></ul></div>
+                <div class="col-md-4 mb-3"><h5 data-translate="footerContact">تواصل معنا</h5><p><i class="bi bi-envelope"></i> info@svuonline.org</p><p><i class="bi bi-telephone"></i> +963-11-1234567</p><div class="mt-2"><a href="#" class="me-2"><i class="bi bi-facebook fs-5"></i></a><a href="#" class="me-2"><i class="bi bi-twitter-x fs-5"></i></a><a href="#" class="me-2"><i class="bi bi-instagram fs-5"></i></a><a href="#"><i class="bi bi-youtube fs-5"></i></a></div></div>
+            </div>
+            <div class="footer-bottom"><p data-translate="footerRights">© 2026 دليل فعاليات الجامعة الافتراضية السورية. جميع الحقوق محفوظة.</p></div>
+        </div>
+    </footer>
+
+    <button id="scrollTopBtn" title="العودة للأعلى"><i class="bi bi-arrow-up"></i></button>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

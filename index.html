@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دليل فعاليات الجامعة الافتراضية</title>
+    <!-- Bootstrap 5 RTL CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="assets/css/styles.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- شريط التنقل Navbar - تصميم زجاجي -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-stars"></i>
+                <span data-translate="brand">دليل فعاليات الجامعة</span>
+            </a>
+            <div class="d-flex align-items-center order-lg-last">
+                <!-- أزرار التحكم -->
+                <div class="control-buttons">
+                    <button class="btn-control" id="themeBtn" onclick="toggleTheme()" title="وضع ليلي/نهاري">
+                        <i class="bi bi-moon-fill"></i>
+                    </button>
+                    <button class="btn-control" id="langBtn" onclick="toggleLanguage()" title="تبديل اللغة">
+                        EN
+                    </button>
+                </div>
+                <button class="navbar-toggler ms-2" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html" data-translate="navHome">الرئيسية</a></li>
+                    <li class="nav-item"><a class="nav-link" href="events.html" data-translate="navEvents">الفعاليات</a></li>
+                    
+                    <li class="nav-item"><a class="nav-link" href="about.html" data-translate="navAbout">عن الدليل</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html" data-translate="navContact">اتصل بنا</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- قسم البطل Hero -->
+    <section class="hero-section">
+        <div class="container">
+            <h1 data-translate="heroTitle">دليل فعاليات الجامعة الافتراضية السورية</h1>
+            <p data-translate="heroSubtitle">اكتشف أحدث الفعاليات الثقافية والرياضية والموسيقية والعائلية</p>
+            <a href="events.html" class="hero-btn">
+                <i class="bi bi-search"></i> <span data-translate="heroBtnText">تصفح الفعاليات</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- المحتوى الرئيسي -->
+    <main>
+        <!-- قسم 1: فعاليات بارزة - سلايدر -->
+        <section class="py-5">
+            <div class="container">
+                <div class="section-header">
+                    <h2 data-translate="featuredTitle">فعاليات بارزة هذا الأسبوع</h2>
+                    <div class="divider"></div>
+                </div>
+                <div id="featuredCarousel" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#featuredCarousel" data-bs-slide-to="0" class="active"></button>
+                        <button type="button" data-bs-target="#featuredCarousel" data-bs-slide-to="1"></button>
+                        <button type="button" data-bs-target="#featuredCarousel" data-bs-slide-to="2"></button>
+                    </div>
+                    <div class="carousel-inner rounded-4">
+                        <div class="carousel-item active">
+                            <img src="assets/img/event1.webp" class="d-block w-100" alt="مهرجان الثقافة الرقمية">
+                            <div class="carousel-caption">
+                                <h5>مهرجان الثقافة الرقمية</h5>
+                                <p>فعالية ثقافية تجمع المبدعين من مختلف التخصصات</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="assets/img/event2.jpg" class="d-block w-100" alt="يوم الرياضة الجامعي">
+                            <div class="carousel-caption">
+                                <h5>يوم الرياضة الجامعي</h5>
+                                <p>مسابقات رياضية متنوعة لجميع الطلاب</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="assets/img/event5.jpg" class="d-block w-100" alt="حفل موسيقي افتراضي">
+                            <div class="carousel-caption">
+                                <h5>حفل موسيقي افتراضي</h5>
+                                <p>أمسية موسيقية مباشرة عبر الإنترنت</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#featuredCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#featuredCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم 2: التصنيفات -->
+        <section class="py-5">
+            <div class="container">
+                <div class="section-header">
+                    <h2 data-translate="categoriesTitle">تصنيفات الفعاليات</h2>
+                    <div class="divider"></div>
+                </div>
+                <div class="text-center">
+                    <a href="events.html" class="category-btn"><i class="bi bi-book"></i> <span data-translate="catCulture">ثقافة</span></a>
+                    <a href="events.html" class="category-btn"><i class="bi bi-trophy"></i> <span data-translate="catSports">رياضة</span></a>
+                    <a href="events.html" class="category-btn"><i class="bi bi-music-note-beamed"></i> <span data-translate="catMusic">موسيقى</span></a>
+                    <a href="events.html" class="category-btn"><i class="bi bi-people"></i> <span data-translate="catFamily">عائلي</span></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم 3: أحدث الفعاليات -->
+        <section class="py-5">
+            <div class="container">
+                <div class="section-header">
+                    <h2 data-translate="latestTitle">أحدث الفعاليات</h2>
+                    <p data-translate="latestSubtitle">تعرّف على آخر الفعاليات المضافة</p>
+                    <div class="divider"></div>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-4 col-md-6 fade-up">
+                        <div class="card">
+                            <div class="card-img-wrapper">
+                                <img src="assets/img/event3.png" class="card-img-top" alt="ندوة التعليم الإلكتروني">
+                            </div>
+                            <div class="card-body">
+                                <span class="badge-pill badge-culture" data-translate="catCulture">ثقافة</span>
+                                <h5 class="card-title mt-2">ندوة التعليم الإلكتروني</h5>
+                                <p class="card-text">ندوة تناقش مستقبل التعليم الإلكتروني وأحدث التقنيات المستخدمة في الجامعات الافتراضية.</p>
+                                <div class="card-meta">
+                                    <span><i class="bi bi-calendar3"></i> 2026-05-15</span>
+                                    <a href="events/event1.html" class="btn-primary-custom btn btn-sm" data-translate="detailsBtn">التفاصيل</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 fade-up">
+                        <div class="card">
+                            <div class="card-img-wrapper">
+                                <img src="assets/img/event6.jpg" class="card-img-top" alt="بطولة الشطرنج">
+                            </div>
+                            <div class="card-body">
+                                <span class="badge-pill badge-sports" data-translate="catSports">رياضة</span>
+                                <h5 class="card-title mt-2">بطولة الشطرنج الافتراضية</h5>
+                                <p class="card-text">بطولة شطرنج أونلاين مفتوحة لجميع طلاب الجامعة مع جوائز قيمة للفائزين.</p>
+                                <div class="card-meta">
+                                    <span><i class="bi bi-calendar3"></i> 2026-05-20</span>
+                                    <a href="events/event2.html" class="btn-primary-custom btn btn-sm" data-translate="detailsBtn">التفاصيل</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 fade-up">
+                        <div class="card">
+                            <div class="card-img-wrapper">
+                                <img src="assets/img/event7.jpg" class="card-img-top" alt="أمسية موسيقية">
+                            </div>
+                            <div class="card-body">
+                                <span class="badge-pill badge-music" data-translate="catMusic">موسيقى</span>
+                                <h5 class="card-title mt-2">أمسية موسيقية شرقية</h5>
+                                <p class="card-text">حفل موسيقي يضم فرقة من الطلاب الموهوبين يقدمون مقطوعات شرقية كلاسيكية.</p>
+                                <div class="card-meta">
+                                    <span><i class="bi bi-calendar3"></i> 2026-05-25</span>
+                                    <a href="events/event3.html" class="btn-primary-custom btn btn-sm" data-translate="detailsBtn">التفاصيل</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 fade-up">
+                        <div class="card">
+                            <div class="card-img-wrapper">
+                                <img src="assets/img/event4.png" class="card-img-top" alt="يوم العائلة">
+                            </div>
+                            <div class="card-body">
+                                <span class="badge-pill badge-family" data-translate="catFamily">عائلي</span>
+                                <h5 class="card-title mt-2">يوم العائلة المفتوح</h5>
+                                <p class="card-text">فعالية عائلية ممتعة تتضمن ورشات عمل وألعاب تفاعلية للأطفال والكبار.</p>
+                                <div class="card-meta">
+                                    <span><i class="bi bi-calendar3"></i> 2026-06-01</span>
+                                    <a href="events/event4.html" class="btn-primary-custom btn btn-sm" data-translate="detailsBtn">التفاصيل</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 fade-up">
+                        <div class="card">
+                            <div class="card-img-wrapper">
+                                <img src="assets/img/event8.png" class="card-img-top" alt="معرض المشاريع">
+                            </div>
+                            <div class="card-body">
+                                <span class="badge-pill badge-culture" data-translate="catCulture">ثقافة</span>
+                                <h5 class="card-title mt-2">معرض مشاريع التخرج</h5>
+                                <p class="card-text">عرض لأفضل مشاريع التخرج من مختلف الكليات مع تقييم من لجنة أكاديمية.</p>
+                                <div class="card-meta">
+                                    <span><i class="bi bi-calendar3"></i> 2026-06-05</span>
+                                    <a href="events/event5.html" class="btn-primary-custom btn btn-sm" data-translate="detailsBtn">التفاصيل</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 fade-up">
+                        <div class="card">
+                            <div class="card-img-wrapper">
+                                <img src="assets/img/event5.jpg" class="card-img-top" alt="ورشة برمجة">
+                            </div>
+                            <div class="card-body">
+                                <span class="badge-pill badge-culture" data-translate="catCulture">ثقافة</span>
+                                <h5 class="card-title mt-2">ورشة البرمجة التفاعلية</h5>
+                                <p class="card-text">ورشة عمل عملية لتعلم أساسيات تطوير الويب باستخدام HTML وCSS وJavaScript.</p>
+                                <div class="card-meta">
+                                    <span><i class="bi bi-calendar3"></i> 2026-06-10</span>
+                                    <a href="events/event6.html" class="btn-primary-custom btn btn-sm" data-translate="detailsBtn">التفاصيل</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم فريق المشروع -->
+        <section class="py-5">
+            <div class="container">
+                <div class="section-header">
+                    <h2 data-translate="teamTitle">فريق المشروع</h2>
+                    <p data-translate="teamSubtitle">الشركاء المساهمون في بناء هذا المشروع</p>
+                    <div class="divider"></div>
+                </div>
+                <div class="row g-4 justify-content-center">
+                    <div class="col-lg-4 col-md-6 fade-up">
+                        <div class="team-card">
+                            <img src="https://ui-avatars.com/api/?name=Gafar+Husian&background=6c63ff&color=fff&size=100&rounded=true" alt="جعفر مصطفى الحسيان">
+                            <h6>جعفر مصطفى الحسيان</h6>
+                            <p class="team-id">gafar_299359</p>
+                            <p class="team-group">C1</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 fade-up">
+                        <div class="team-card">
+                            <img src="https://ui-avatars.com/api/?name=Sedra+Atallah&background=ff6584&color=fff&size=100&rounded=true" alt="سيدرة عبد الكريم العطالله">
+                            <h6>سيدرة عبد الكريم العطالله</h6>
+                            <p class="team-id">Sedra_328118</p>
+                            <p class="team-group">C3</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 fade-up">
+                        <div class="team-card">
+                            <img src="https://ui-avatars.com/api/?name=Layal+Dakkak&background=43b97f&color=fff&size=100&rounded=true" alt="ليال سامر الدكاك">
+                            <h6>ليال سامر الدكاك</h6>
+                            <p class="team-id">layal_332815</p>
+                            <p class="team-group">C7</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 fade-up">
+                        <div class="team-card">
+                            <img src="https://ui-avatars.com/api/?name=Raghad+Shamat&background=ffb347&color=fff&size=100&rounded=true" alt="رغد حسان ابو الشامات">
+                            <h6>رغد حسان ابو الشامات</h6>
+                            <p class="team-id">raghad_327282</p>
+                            <p class="team-group">C7</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 fade-up">
+                        <div class="team-card">
+                            <img src="https://ui-avatars.com/api/?name=Mhd+Haj&background=9c27b0&color=fff&size=100&rounded=true" alt="محمد حاج حمود">
+                            <h6>محمد حاج حمود</h6>
+                            <p class="team-id">mhd_305002</p>
+                            <p class="team-group">C7</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- التذييل Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <h5><i class="bi bi-stars"></i> <span data-translate="brand">دليل فعاليات الجامعة</span></h5>
+                    <p data-translate="footerDesc">منصة شاملة لعرض جميع فعاليات الجامعة الافتراضية السورية بمختلف تصنيفاتها.</p>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h5 data-translate="footerLinks">روابط سريعة</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" data-translate="navHome">الرئيسية</a></li>
+                        <li><a href="events.html" data-translate="navEvents">الفعاليات</a></li>
+                        <li><a href="about.html" data-translate="navAbout">عن الدليل</a></li>
+                        <li><a href="contact.html" data-translate="navContact">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h5 data-translate="footerContact">تواصل معنا</h5>
+                    <p><i class="bi bi-envelope"></i> info@svuonline.org</p>
+                    <p><i class="bi bi-telephone"></i> +963-11-1234567</p>
+                    <div class="mt-2">
+                        <a href="#" class="me-2"><i class="bi bi-facebook fs-5"></i></a>
+                        <a href="#" class="me-2"><i class="bi bi-twitter-x fs-5"></i></a>
+                        <a href="#" class="me-2"><i class="bi bi-instagram fs-5"></i></a>
+                        <a href="#"><i class="bi bi-youtube fs-5"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-translate="footerRights">© 2026 دليل فعاليات الجامعة الافتراضية السورية. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- زر العودة للأعلى -->
+    <button id="scrollTopBtn" title="العودة للأعلى"><i class="bi bi-arrow-up"></i></button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
